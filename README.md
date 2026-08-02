@@ -1,3 +1,3 @@
-# Project Name
+# Bedrock Setup
 
-A new project initialized by repo-init.
+Pre-class environment setup and verification for the "Building Production-Ready Agents with Amazon Bedrock AgentCore" course.

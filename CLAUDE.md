@@ -1,5 +1,5 @@
 # Project Overview
-This project was scaffolded using the `repo-init` skill. 
+This project provides standalone pre-class setup and environment verification for "Building Production-Ready Agents with Amazon Bedrock AgentCore".
 
 ## Directory Layout
 - `llm-context/`: Stores context for LLM agents.
