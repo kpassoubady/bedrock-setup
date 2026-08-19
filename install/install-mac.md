@@ -81,6 +81,24 @@ python3 -c "import boto3; print(boto3.__version__)"
 
 Download from [code.visualstudio.com](https://code.visualstudio.com/) and install the `.zip` archive. Move Visual Studio Code.app to your Applications folder.
 
+Install the `code` command in your `PATH` (Command Palette → `Shell Command: Install 'code' command in PATH`), then install the required extensions:
+
+```bash
+code --install-extension ms-python.python
+code --install-extension ms-toolsai.jupyter
+```
+
+- **Python** (`ms-python.python`) — run and debug the lab scripts in `day1/labs/`.
+- **Jupyter** (`ms-toolsai.jupyter`) — run the `.ipynb` demo notebooks in `day1/demos/` locally instead of (or alongside) Google Colab.
+
+**Optional — Google Colab for VS Code:** if you prefer to keep working in VS Code but run demo notebooks against a hosted Colab runtime (useful if you don't want to manage local Python kernels), install the [Colab extension](https://marketplace.visualstudio.com/items?itemName=google.colab):
+
+```bash
+code --install-extension google.colab
+```
+
+Open a demo `.ipynb` file, click **Select Kernel → Colab**, and sign in with your Google account. This is not required — the course also works with Google Colab in a browser tab or a local Jupyter kernel.
+
 ## 7. Clone the Companion Repository
 
 ```bash
