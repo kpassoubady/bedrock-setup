@@ -1,0 +1,63 @@
+# Welcome to Building Production-Ready Agents with Amazon Bedrock AgentCore!
+
+To ensure a smooth and productive learning experience, please complete the setup before class.
+
+## 📋 Course Overview
+
+Course catalog: [AgentCore 4-Hour AM/PM Outline](https://github.com/kpassoubady/bedrock-setup/blob/main/catalog/agentcore-4hour-am-pm-outline.md)
+
+This is a 4-hour, instructor-led session (delivered once to a morning cohort and once to an afternoon cohort) covering Amazon Bedrock AgentCore Runtime, Gateway, Identity, Memory, and Observability. The course uses Python, the AWS CLI, boto3, and a supplied AWS sandbox environment, with demos run in Jupyter/Google Colab and labs run locally in VS Code.
+
+## 🛠️ Pre-Class Setup (Required)
+
+Installation guide: [Pre-Class Setup — Bedrock AgentCore](https://github.com/kpassoubady/bedrock-setup/blob/main/install/install.md)
+
+| Tool | Purpose |
+|------|---------|
+| Google account | Access Google Colab for demos |
+| Web browser (Chrome or Firefox) | Open Colab notebooks and the AWS Console |
+| AWS CLI v2 | Configure sandbox credentials provided by your instructor |
+| Python 3.10+ | Run lab scripts locally |
+| boto3 | AWS SDK for Python (pre-installed in Colab; installed via `requirements.txt` for local labs) |
+| Git | Clone the course companion repository |
+| VS Code | Edit and run labs and notebooks locally |
+| VS Code extensions: Python, Jupyter | Run lab scripts and `.ipynb` demo notebooks inside VS Code |
+
+OS-specific instructions are available for [macOS](https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-mac.md) and [Windows](https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-win.md).
+
+Once installed, use the [quickstart-project](https://github.com/kpassoubady/bedrock-setup/tree/main/quickstart-project) to verify your basic toolchain (Python and boto3). Run `verify_setup.py` locally, or run `verify_setup.ipynb` locally or in Google Colab — no AWS credentials needed yet, since sandbox keys aren't issued until the day you join.
+
+On the day you join, your instructor will send a link to your team's `team-XX.env` file with your sandbox credentials and Region. Load it into your terminal (macOS/Linux/Git Bash: `source team-01.env`; Windows PowerShell: the included `load-team-env.ps1` helper), then verify AWS and Bedrock access with the [`quickstart-project/aws`](https://github.com/kpassoubady/bedrock-setup/tree/main/quickstart-project/aws) script or notebook. Full steps for both operating systems are in its README.
+
+## ✅ Checklist Before Class
+
+- [ ] Install Git
+- [ ] Install Python 3.10+
+- [ ] Install AWS CLI v2
+- [ ] Install boto3
+- [ ] Install VS Code with the Python and Jupyter extensions
+- [ ] Clone the [bedrock-companion](https://github.com/kpassoubady/bedrock-companion) repository
+- [ ] Run `quickstart-project/verify_setup.py` (or `verify_setup.ipynb` locally or in Colab) and confirm it prints `SETUP_VERIFIED`
+
+**On the day you join** (after your instructor sends your `team-XX.env` file):
+
+- [ ] Load `team-XX.env` into your terminal (`source team-01.env`, or `load-team-env.ps1` on Windows PowerShell)
+- [ ] Run `quickstart-project/aws/verify_aws_setup.py` (or `verify_aws_setup.ipynb` locally or in Colab) and confirm it prints `AWS_SETUP_VERIFIED`
+
+## 📚 Quick Links
+
+| Resource | Link |
+|----------|------|
+| Course Catalog | https://github.com/kpassoubady/bedrock-setup/blob/main/catalog/agentcore-4hour-am-pm-outline.md |
+| Installation Guide | https://github.com/kpassoubady/bedrock-setup/blob/main/install/install.md |
+| macOS Setup | https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-mac.md |
+| Windows Setup | https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-win.md |
+| Quickstart Project (basic toolchain) | https://github.com/kpassoubady/bedrock-setup/tree/main/quickstart-project |
+| AWS Sandbox Verification (day of class) | https://github.com/kpassoubady/bedrock-setup/tree/main/quickstart-project/aws |
+| Companion Repository | https://github.com/kpassoubady/bedrock-companion |
+
+## 🆘 Need Help?
+
+If you encounter any issues during setup, please don't hesitate to reach out before the training day.
+
+Looking forward to seeing you in class! 🚀

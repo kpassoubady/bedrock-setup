@@ -6,12 +6,19 @@ Welcome to **Building Production-Ready Agents with Amazon Bedrock AgentCore**. C
 
 | Tool | Purpose |
 |------|---------|
-| Google account | Access Google Colab for demos and labs |
+| Google account | Access Google Colab for demos |
 | Web browser (Chrome or Firefox) | Open Colab notebooks and the AWS Console |
 | AWS CLI v2 | Configure sandbox credentials provided by your instructor |
-| Python 3.10+ | Run lab scripts locally (optional — Colab covers this) |
-| boto3 | AWS SDK for Python (pre-installed in Colab) |
+| Python 3.10+ | Run lab scripts locally |
+| boto3 | AWS SDK for Python (pre-installed in Colab; installed via `requirements.txt` for local labs) |
 | Git | Clone the course companion repository |
+| VS Code | Edit and run labs and notebooks locally |
+| VS Code extensions: Python, Jupyter | Run lab scripts and `.ipynb` demo notebooks inside VS Code |
+
+## Demos vs. Labs
+
+- **Demos** (`day1/demos/`) are Jupyter notebooks (`.ipynb`). Run each one either in **Google Colab** (click the "Open in Colab" badge in the demo's `README.md`, no install required) or **locally** in VS Code with the Jupyter extension.
+- **Labs** (`day1/labs/`) are Python scripts run from a local virtual environment in a terminal (VS Code's integrated terminal works well). They do not require Colab.
 
 ## Choose Your Setup
 
@@ -21,21 +28,28 @@ Welcome to **Building Production-Ready Agents with Amazon Bedrock AgentCore**. C
 | macOS | [macOS Setup](install-mac.md) |
 | Windows | [Windows Setup](install-win.md) |
 
-## After Setup
+## Verify the Basic Toolchain (Before Class)
 
-Your instructor will provide:
-- AWS sandbox credentials (Access Key ID and Secret Access Key)
-- Execution role ARN
-- S3 bucket name
-- Team prefix
+You don't need AWS sandbox credentials for this step — they aren't issued until the day you join. Once you've completed your OS-specific install guide, confirm Python and boto3 are ready using the [quickstart-project](../quickstart-project/):
 
-Once you have these, run the verification script to confirm everything works:
+1. Run the Python script: `cd quickstart-project && python3 -m pip install -r requirements.txt && python3 verify_setup.py`
+2. Or open [`quickstart-project/verify_setup.ipynb`](../quickstart-project/verify_setup.ipynb) locally in VS Code/Jupyter, or in Google Colab via its "Open in Colab" badge.
 
-```bash
-aws sts get-caller-identity
-```
+A successful run ends with the `SETUP_VERIFIED` marker.
 
-If this returns your sandbox identity without errors, you are ready for class.
+## Verify AWS Sandbox Access (Day of Class)
+
+On the day you join, your instructor sends a presigned link to your team's `team-XX.env` file, containing your sandbox AWS Access Key ID, Secret Access Key, and Region.
+
+1. Save `team-XX.env` outside this repo (never commit it — it contains a live AWS key).
+2. Load it into your terminal:
+   - **macOS / Linux / Windows Git Bash**: `source ~/team-01.env`
+   - **Windows PowerShell**: `quickstart-project\aws\load-team-env.ps1 -Path C:\Users\you\team-01.env`
+3. Confirm AWS and Bedrock access with [`quickstart-project/aws`](../quickstart-project/aws/):
+   - Run the Python script: `cd quickstart-project/aws && python3 -m pip install -r requirements.txt && python3 verify_aws_setup.py`
+   - Or open [`quickstart-project/aws/verify_aws_setup.ipynb`](../quickstart-project/aws/verify_aws_setup.ipynb) locally in VS Code/Jupyter (launched from the same terminal), or in Google Colab via its "Open in Colab" badge.
+
+A successful run ends with the `AWS_SETUP_VERIFIED region=<your-region>` marker. If this prints without errors, you are ready for class. Full OS-specific instructions and troubleshooting are in the [quickstart-project/aws README](../quickstart-project/aws/README.md).
 
 ---
 
