@@ -19,9 +19,13 @@ Installation guide: [Pre-Class Setup — Bedrock AgentCore](https://github.com/k
 | AWS CLI v2 | Configure sandbox credentials provided by your instructor |
 | Python 3.10+ | Run lab scripts locally |
 | boto3 | AWS SDK for Python (pre-installed in Colab; installed via `requirements.txt` for local labs) |
-| Git | Clone the course companion repository |
+| Git | Version control for course materials |
 | VS Code | Edit and run labs and notebooks locally |
 | VS Code extensions: Python, Jupyter | Run lab scripts and `.ipynb` demo notebooks inside VS Code |
+| VS Code extension: Colab (`google.colab`) | Run `.ipynb` notebooks against a hosted Google Colab runtime from inside VS Code (recommended) |
+| LLM assistant of your choice | Get help with the labs: Claude, Gemini, ChatGPT, or any other |
+
+You are encouraged to use the LLM of your choice to work through the labs. Never paste your sandbox credentials into an LLM chat. See [Use an LLM Assistant for the Labs](https://github.com/kpassoubady/bedrock-setup/blob/main/install/install.md#use-an-llm-assistant-for-the-labs).
 
 OS-specific instructions are available for [macOS](https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-mac.md) and [Windows](https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-win.md).
 
@@ -35,8 +39,8 @@ On the day you join, your instructor will send a link to your team's `team-XX.en
 - [ ] Install Python 3.10+
 - [ ] Install AWS CLI v2
 - [ ] Install boto3
-- [ ] Install VS Code with the Python and Jupyter extensions
-- [ ] Clone the [bedrock-companion](https://github.com/kpassoubady/bedrock-companion) repository
+- [ ] Install VS Code with the Python, Jupyter, and Colab extensions
+- [ ] Have an LLM assistant of your choice (Claude, Gemini, ChatGPT, etc.) ready to use during the labs
 - [ ] Run `quickstart-project/verify_setup.py` (or `verify_setup.ipynb` locally or in Colab) and confirm it prints `SETUP_VERIFIED`
 
 **On the day you join** (after your instructor sends your `team-XX.env` file):

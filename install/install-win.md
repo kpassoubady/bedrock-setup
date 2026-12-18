@@ -60,27 +60,26 @@ Open a new terminal and install the required extensions:
 ```powershell
 code --install-extension ms-python.python
 code --install-extension ms-toolsai.jupyter
+code --install-extension google.colab
 ```
 
 - **Python** (`ms-python.python`) — run and debug the lab scripts in `day1/labs/`.
 - **Jupyter** (`ms-toolsai.jupyter`) — run the `.ipynb` demo notebooks in `day1/demos/` locally instead of (or alongside) Google Colab.
+- **Colab** (`google.colab`) — the [Google Colab VS Code extension](https://github.com/googlecolab/colab-vscode). It builds on the Jupyter extension and lets you run notebooks on a hosted Colab runtime from inside VS Code, so you don't need to manage a local Python kernel.
 
-**Optional — Google Colab for VS Code:** if you prefer to keep working in VS Code but run demo notebooks against a hosted Colab runtime (useful if you don't want to manage local Python kernels), install the [Colab extension](https://marketplace.visualstudio.com/items?itemName=google.colab):
+Using the Colab extension:
 
-```powershell
-code --install-extension google.colab
-```
+1. Open or create a `.ipynb` notebook in VS Code.
+2. When prompted, sign in with your Google account.
+3. Click **Select Kernel → Colab → Auto Connect**.
 
-Open a demo `.ipynb` file, click **Select Kernel → Colab**, and sign in with your Google account. This is not required — the course also works with Google Colab in a browser tab or a local Jupyter kernel.
+You can also install it from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=google.colab) (Extensions view, search for "Colab"). If you use a VS Code-compatible editor that doesn't connect to the Marketplace (for example VSCodium), get it from [Open VSX](https://open-vsx.org/extension/Google/colab) instead.
 
-## 6. Clone the Companion Repository
+The Colab extension is recommended but not required. The course also works with Google Colab in a browser tab or a local Jupyter kernel.
 
-```powershell
-git clone https://github.com/kpassoubady/bedrock-companion.git
-cd bedrock-companion
-```
+**Optional — LLM assistant:** use the LLM of your choice (Claude, Gemini, ChatGPT, etc.) to help with the labs. Many have VS Code extensions, or you can use the web app alongside VS Code. See [Use an LLM Assistant for the Labs](install.md#use-an-llm-assistant-for-the-labs).
 
-## 7. Configure AWS Credentials
+## 6. Configure AWS Credentials
 
 Your instructor will provide sandbox credentials. Run:
 

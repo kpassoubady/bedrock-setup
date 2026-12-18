@@ -11,9 +11,11 @@ Welcome to **Building Production-Ready Agents with Amazon Bedrock AgentCore**. C
 | AWS CLI v2 | Configure sandbox credentials provided by your instructor |
 | Python 3.10+ | Run lab scripts locally |
 | boto3 | AWS SDK for Python (pre-installed in Colab; installed via `requirements.txt` for local labs) |
-| Git | Clone the course companion repository |
+| Git | Version control for course materials |
 | VS Code | Edit and run labs and notebooks locally |
 | VS Code extensions: Python, Jupyter | Run lab scripts and `.ipynb` demo notebooks inside VS Code |
+| VS Code extension: Colab (`google.colab`) | Run `.ipynb` notebooks against a hosted Google Colab runtime from inside VS Code (recommended; see [colab-vscode](https://github.com/googlecolab/colab-vscode)) |
+| LLM assistant of your choice | Get help with the labs: Claude, Gemini, ChatGPT, or any other (see [Use an LLM Assistant for the Labs](#use-an-llm-assistant-for-the-labs)) |
 
 ## Demos vs. Labs
 
@@ -50,6 +52,15 @@ On the day you join, your instructor sends a presigned link to your team's `team
    - Or open [`quickstart-project/aws/verify_aws_setup.ipynb`](../quickstart-project/aws/verify_aws_setup.ipynb) locally in VS Code/Jupyter (launched from the same terminal), or in Google Colab via its "Open in Colab" badge.
 
 A successful run ends with the `AWS_SETUP_VERIFIED region=<your-region>` marker. If this prints without errors, you are ready for class. Full OS-specific instructions and troubleshooting are in the [quickstart-project/aws README](../quickstart-project/aws/README.md).
+
+## Use an LLM Assistant for the Labs
+
+You are encouraged to use the LLM assistant you already prefer (Claude, Gemini, ChatGPT, Copilot, or any other) while working through the labs. There is no required tool, and the course does not depend on any particular model. Use it to explain unfamiliar boto3 or AgentCore calls, debug tracebacks, and talk through the TODOs in each lab's `start/` folder.
+
+- Use the chat app, a VS Code extension, or a CLI agent, whichever you are comfortable with. Have it ready before class so you don't lose lab time on sign-in.
+- Give the assistant context: paste the lab README, the relevant code, and the full error message.
+- Never paste your sandbox credentials (`team-XX.env`, access keys, secret keys) into an LLM chat or commit them to a repo. Keep them in your terminal environment only.
+- Treat answers as suggestions. Run the code and check it against the lab's expected output and the AWS documentation.
 
 ---
 
