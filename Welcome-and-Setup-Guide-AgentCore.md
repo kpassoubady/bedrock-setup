@@ -4,9 +4,9 @@ To ensure a smooth and productive learning experience, please complete the setup
 
 ## 📋 Course Overview
 
-Course catalog: [AgentCore 4-Hour AM/PM Outline](https://github.com/kpassoubady/bedrock-setup/blob/main/catalog/agentcore-4hour-am-pm-outline.md)
+Course catalog: [Building Production-Ready Agents with Amazon Bedrock AgentCore — Course Outline](https://github.com/kpassoubady/bedrock-setup/blob/main/catalog/v2-outline-Building-Production-Ready-Agents-with-Amazon-Bedrock-AgentCore.md)
 
-This is a 4-hour, instructor-led session (delivered once to a morning cohort and once to an afternoon cohort) covering Amazon Bedrock AgentCore Runtime, Gateway, Identity, Memory, and Observability. The course uses Python, the AWS CLI, boto3, and a supplied AWS sandbox environment, with demos run in Jupyter/Google Colab and labs run locally in VS Code.
+This is a 2-day, instructor-led course (8 hours per day, including breaks and lunch) covering Amazon Bedrock AgentCore Runtime, Gateway, Identity, Memory, Observability, and Evaluations. The course uses Python, the AWS CLI, boto3, and a supplied AWS sandbox environment, with demos run in Jupyter/Google Colab and labs run locally in VS Code.
 
 ## 🛠️ Pre-Class Setup (Required)
 
@@ -52,13 +52,13 @@ On the day you join, your instructor will send a link to your team's `team-XX.en
 
 | Resource | Link |
 |----------|------|
-| Course Catalog | https://github.com/kpassoubady/bedrock-setup/blob/main/catalog/agentcore-4hour-am-pm-outline.md |
+| Course Catalog | https://github.com/kpassoubady/bedrock-setup/blob/main/catalog/v2-outline-Building-Production-Ready-Agents-with-Amazon-Bedrock-AgentCore.md |
 | Installation Guide | https://github.com/kpassoubady/bedrock-setup/blob/main/install/install.md |
 | macOS Setup | https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-mac.md |
 | Windows Setup | https://github.com/kpassoubady/bedrock-setup/blob/main/install/install-win.md |
 | Quickstart Project (basic toolchain) | https://github.com/kpassoubady/bedrock-setup/tree/main/quickstart-project |
 | AWS Sandbox Verification (day of class) | https://github.com/kpassoubady/bedrock-setup/tree/main/quickstart-project/aws |
-| Companion Repository | https://github.com/kpassoubady/bedrock-companion |
+
 
 ## 🆘 Need Help?
 

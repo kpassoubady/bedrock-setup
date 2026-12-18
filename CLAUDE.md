@@ -7,7 +7,7 @@ This project provides standalone pre-class setup and environment verification fo
 - `quickstart-project/`: Two-stage installation verification, since AWS sandbox credentials aren't issued until the day of class.
   - `verify_setup.py` / `verify_setup.ipynb`: Pre-class check — Python and boto3 only, no AWS credentials needed.
   - `aws/`: Day-of-class check — `verify_aws_setup.py` / `verify_aws_setup.ipynb` confirm AWS credentials and Bedrock read access once sandbox keys are issued.
-- `Welcome.md`: Student-facing pre-class message, checklist, and quick links.
+- `Welcome-and-Setup-Guide-AgentCore.md`: Student-facing pre-class message, checklist, and quick links.
 - `llm-context/`: Stores context for LLM agents.
 
 ## Verification Steps
@@ -20,4 +20,4 @@ This project provides standalone pre-class setup and environment verification fo
 - OS-specific install guides live in `install/install-mac.md` and `install/install-win.md`; common prerequisites and verification steps belong in `install/install.md`.
 - Keep `quickstart-project/` credential-free (Python + boto3 only) — it must be runnable before students have sandbox access. Keep all AWS-credential-dependent checks (STS, Bedrock) isolated under `quickstart-project/aws/`, since that step can only run on the day sandbox keys are issued.
 - Do not expand either folder into course exercises — those belong in `bedrock-companion`.
-- Maintain `Welcome.md`'s checklist in sync with `install/install.md`, `quickstart-project/README.md`, and `quickstart-project/aws/README.md`.
+- Maintain `Welcome-and-Setup-Guide-AgentCore.md`'s checklist in sync with `install/install.md`, `quickstart-project/README.md`, and `quickstart-project/aws/README.md`.
